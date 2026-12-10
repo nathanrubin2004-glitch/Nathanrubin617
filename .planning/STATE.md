@@ -5,7 +5,7 @@ milestone_name: milestone
 status: completed
 stopped_at: "Completed 04-03-PLAN.md: end-to-end production verification approved"
 last_updated: "2026-04-22T19:30:00.000Z"
-last_activity: 2026-11-04
+last_activity: 2026-12-10
 progress:
   total_phases: 4
   completed_phases: 4
@@ -28,7 +28,7 @@ See: .planning/PROJECT.md (updated 2026-03-28)
 Phase: 04
 Plan: Not started
 Status: All phases and plans complete — v1.0 milestone delivered
-Last activity: 2026-11-04 — Faster hero, updated About portrait, and compact Books carousel verified with Node mocks
+Last activity: 2026-12-10 — Published Career Talks at Artists for Humanity completed event; live content and photo verified
 
 Progress: [##########] 100%
 
@@ -107,8 +107,10 @@ None yet.
 
 | 261104-gh6 | Faster hero, updated About portrait, compact accessible Books carousel | 2026-11-04 | 05a60bd | [261104-gh6](./quick/261104-gh6-speed-hero-rotation-replace-about-portra/) |
 
+| 261210-gcy | Publish Career Talks at Artists for Humanity completed event | 2026-12-10 | 23987ce | [261210-gcy](./quick/261210-gcy-add-career-talks-at-artists-for-humanity/) |
+
 ## Session Continuity
 
-Last session: 2026-11-04
-Stopped at: Completed quick task 261104-gh6; browser visual verification unavailable
+Last session: 2026-12-10
+Stopped at: Completed quick task 261210-gcy; production verified, flyer unavailable locally
 Resume file: None
