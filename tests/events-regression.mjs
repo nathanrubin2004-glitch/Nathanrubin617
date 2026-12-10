@@ -28,7 +28,8 @@ assert.match(read('index.html'), /href="community-engagement\.html#events"/);
 assert.match(html, /Upcoming school visits, book readings, and community workshops are currently being scheduled\./);
 assert.match(html, /href="contact\.html"[^>]*>Invite Nathan to Your School or Organization<\/a>/);
 const archived = html.match(/<section id="completed-events"[\s\S]*?<\/section>/)[0];
-assert.equal(crypto.createHash('sha256').update(archived).digest('hex'), '4a3c6dae767a89f7ea779c1d6c7f16aaaf42a6a8ba0e220015657f4d6863d916', 'archive exactly matches verified pre-change baseline');
+const previousArchive = archived.replace(/\n\n                <!-- AFH Career Talks start -->[\s\S]*?<!-- AFH Career Talks end -->/, '');
+assert.equal(crypto.createHash('sha256').update(previousArchive).digest('hex'), '4a3c6dae767a89f7ea779c1d6c7f16aaaf42a6a8ba0e220015657f4d6863d916', 'previous archive exactly matches verified pre-change baseline');
 
 const script = html.match(/<script id="event-lifecycle">([\s\S]*?)<\/script>/)[1];
 const end = Date.parse('2026-12-12T16:30:00-05:00');
